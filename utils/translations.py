@@ -1,0 +1,127 @@
+"""
+EcoVision — Translations Utility
+Provides bilingual UI text for English and Hindi.
+"""
+
+TRANSLATIONS = {
+    'en': {
+        'app_title': 'EcoVision',
+        'app_subtitle': 'AI-Powered Crop Health Monitoring System',
+        'language_label': 'Select Language / भाषा चुनें',
+        'step1_header': 'Step 1: Enter Farm Details',
+        'farm_name_label': 'Farm Name',
+        'farmer_name_label': 'Farmer Name',
+        'state_label': 'State',
+        'latitude_label': 'Latitude (decimal degrees)',
+        'longitude_label': 'Longitude (decimal degrees)',
+        'lat_help': 'Find on Google Maps — right click your farm location and copy the first number',
+        'step2_header': 'Step 2: Upload Satellite/Drone Image',
+        'upload_label': 'Upload field image (PNG, JPG, JPEG, TIF, TIFF)',
+        'demo_label': 'Or use a demonstration image',
+        'demo_option1': 'Demo 1 — Healthy Field',
+        'demo_option2': 'Demo 2 — Drought Stress',
+        'demo_option3': 'Demo 3 — Waterlogging',
+        'demo_option4': 'Demo 4 — Mixed Conditions',
+        'analyse_button': '🔍 Analyse Field',
+        'processing_msg': 'Analysing your field... please wait',
+        'results_header': 'Analysis Results',
+        'ndvi_section': 'NDVI Vegetation Health',
+        'stress_section': 'Water Stress Zones',
+        'weather_section': 'Weather Conditions (Last 14 Days)',
+        'diagnosis_section': 'Diagnosis & Recommendations',
+        'download_pdf': '📄 Download PDF Report',
+        'download_json': '📋 Download JSON Data',
+        'download_csv': '📊 Download CSV Data',
+        'error_no_image': 'Please upload an image or select a demonstration image.',
+        'error_no_farm': 'Please enter the farm name before analysing.',
+        'healthy_label': 'Healthy',
+        'moderate_label': 'Moderate Stress',
+        'severe_label': 'Severe Stress',
+        'zones_none': 'No significant water stress zones detected.',
+        'max_temp': 'Avg Max Temperature',
+        'min_temp': 'Avg Min Temperature',
+        'humidity': 'Avg Humidity',
+        'precip_14d': 'Total Precipitation (14 days)',
+        'precip_7d': 'Recent Precipitation (7 days)',
+        'weather_unavailable': 'Weather data unavailable. Check internet connection.',
+        'analysis_complete': '✅ Analysis complete!',
+        'priority_label': 'Priority',
+        'cause_label': 'Cause',
+        'action_label': 'Recommended Action',
+        'no_action': 'No immediate action required.',
+        'zones_header': 'Zone ID',
+        'zone_type': 'Type',
+        'zone_severity': 'Severity',
+        'zone_area': 'Area %',
+        'total_stressed': 'Total Stressed Area',
+        'overall_status': 'Overall Status',
+        'mean_ndvi': 'Mean NDVI',
+    },
+    'hi': {
+        'app_title': 'EcoVision',
+        'app_subtitle': 'AI-संचालित फसल स्वास्थ्य निगरानी प्रणाली',
+        'language_label': 'Select Language / भाषा चुनें',
+        'step1_header': 'चरण 1: खेत की जानकारी दर्ज करें',
+        'farm_name_label': 'खेत का नाम',
+        'farmer_name_label': 'किसान का नाम',
+        'state_label': 'राज्य',
+        'latitude_label': 'अक्षांश (दशमलव डिग्री)',
+        'longitude_label': 'देशांतर (दशमलव डिग्री)',
+        'lat_help': 'Google Maps पर खोजें — अपने खेत की जगह पर राइट क्लिक करें और पहला नंबर कॉपी करें',
+        'step2_header': 'चरण 2: सैटेलाइट/ड्रोन छवि अपलोड करें',
+        'upload_label': 'खेत की छवि अपलोड करें (PNG, JPG, JPEG, TIF, TIFF)',
+        'demo_label': 'या एक प्रदर्शन छवि का उपयोग करें',
+        'demo_option1': 'डेमो 1 — स्वस्थ खेत',
+        'demo_option2': 'डेमो 2 — सूखे का तनाव',
+        'demo_option3': 'डेमो 3 — जलभराव',
+        'demo_option4': 'डेमो 4 — मिश्रित स्थितियां',
+        'analyse_button': '🔍 खेत का विश्लेषण करें',
+        'processing_msg': 'आपके खेत का विश्लेषण हो रहा है... कृपया प्रतीक्षा करें',
+        'results_header': 'विश्लेषण परिणाम',
+        'ndvi_section': 'NDVI वनस्पति स्वास्थ्य',
+        'stress_section': 'जल तनाव क्षेत्र',
+        'weather_section': 'मौसम की स्थिति (पिछले 14 दिन)',
+        'diagnosis_section': 'निदान और सिफारिशें',
+        'download_pdf': '📄 PDF रिपोर्ट डाउनलोड करें',
+        'download_json': '📋 JSON डेटा डाउनलोड करें',
+        'download_csv': '📊 CSV डेटा डाउनलोड करें',
+        'error_no_image': 'कृपया एक छवि अपलोड करें या एक प्रदर्शन छवि चुनें।',
+        'error_no_farm': 'विश्लेषण से पहले खेत का नाम दर्ज करें।',
+        'healthy_label': 'स्वस्थ',
+        'moderate_label': 'मध्यम तनाव',
+        'severe_label': 'गंभीर तनाव',
+        'zones_none': 'कोई महत्वपूर्ण जल तनाव क्षेत्र नहीं पाया गया।',
+        'max_temp': 'औसत अधिकतम तापमान',
+        'min_temp': 'औसत न्यूनतम तापमान',
+        'humidity': 'औसत आर्द्रता',
+        'precip_14d': 'कुल वर्षा (14 दिन)',
+        'precip_7d': 'हाल की वर्षा (7 दिन)',
+        'weather_unavailable': 'मौसम डेटा उपलब्ध नहीं है। इंटरनेट कनेक्शन जांचें।',
+        'analysis_complete': '✅ विश्लेषण पूर्ण!',
+        'priority_label': 'प्राथमिकता',
+        'cause_label': 'कारण',
+        'action_label': 'अनुशंसित कार्रवाई',
+        'no_action': 'कोई तत्काल कार्रवाई की आवश्यकता नहीं।',
+        'zones_header': 'क्षेत्र ID',
+        'zone_type': 'प्रकार',
+        'zone_severity': 'गंभीरता',
+        'zone_area': 'क्षेत्र %',
+        'total_stressed': 'कुल तनावग्रस्त क्षेत्र',
+        'overall_status': 'समग्र स्थिति',
+        'mean_ndvi': 'औसत NDVI',
+    }
+}
+
+
+def t(key, lang='en'):
+    """
+    Return translated UI string for a given key and language.
+
+    Args:
+        key (str): Translation key.
+        lang (str): Language code — 'en' or 'hi'.
+
+    Returns:
+        str: Translated string, or the key itself if not found.
+    """
+    return TRANSLATIONS.get(lang, TRANSLATIONS['en']).get(key, key)
